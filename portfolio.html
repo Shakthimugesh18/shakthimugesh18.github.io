@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shakthi Mugesh | 3D Portfolio</title><style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top,#1e3a8a,#020617);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  position:sticky;
+  top:0;
+  backdrop-filter: blur(10px);
+}
+
+nav h1{
+  background: linear-gradient(90deg,#38bdf8,#a855f7);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:80px 60px;
+}
+
+.hero img{
+  width:280px;
+  border-radius:20px;
+  transform: perspective(1000px) rotateY(-10deg);
+  box-shadow:0 20px 50px rgba(56,189,248,0.5);
+  transition:0.5s;
+}
+
+.hero img:hover{
+  transform: perspective(1000px) rotateY(10deg) scale(1.05);
+}
+
+.hero-text h2{
+  font-size:48px;
+}
+
+.hero-text span{
+  background: linear-gradient(90deg,#38bdf8,#a855f7);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.hero-text h3{
+  margin:10px 0;
+  color:#cbd5f5;
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background: linear-gradient(90deg,#38bdf8,#a855f7);
+  color:white;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.btn:hover{
+  transform: scale(1.1);
+  box-shadow:0 0 20px #a855f7;
+}
+
+/* SECTION */
+.section{
+  padding:60px;
+}
+
+/* SKILLS */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+}
+
+.skill{
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding:15px 25px;
+  margin:10px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.skill:hover{
+  transform: translateY(-10px) scale(1.1);
+  background: linear-gradient(135deg,#38bdf8,#a855f7);
+}
+
+/* CARDS */
+.card{
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  padding:25px;
+  margin-top:20px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform: rotateX(5deg) scale(1.05);
+  box-shadow:0 10px 30px rgba(168,85,247,0.4);
+}
+
+/* CONTACT */
+.contact p{
+  margin:10px 0;
+}
+
+/* FLOATING BACKGROUND CIRCLES */
+.circle{
+  position:absolute;
+  border-radius:50%;
+  background: rgba(168,85,247,0.2);
+  animation: float 6s infinite ease-in-out;
+}
+
+.circle:nth-child(1){ width:150px; height:150px; top:10%; left:10%; }
+.circle:nth-child(2){ width:100px; height:100px; bottom:20%; right:15%; }
+
+@keyframes float{
+  0%,100%{ transform: translateY(0); }
+  50%{ transform: translateY(-20px); }
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+}
+</style></head><body><div class="circle"></div>
+<div class="circle"></div><nav>
+<h1>Shakthi Mugesh Portfolio</h1>
+<div>
+<a href="#">Home</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+</nav><section class="hero">
+<div class="hero-text">
+<h2>Hi, I'm <span>Shakthi Mugesh</span></h2>
+<h3>Java Back-End Developer</h3>
+<p>Building scalable backend systems with Java & SQL.</p>
+<button class="btn">Hire Me</button>
+</div>
+<img src="profile.jpg">
+</section><section class="section" id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">Java</div>
+<div class="skill">SQL</div>
+<div class="skill">MySQL</div>
+<div class="skill">Power BI</div>
+</div>
+</section><section class="section" id="education">
+<h2>Education</h2>
+<div class="card">
+<h3>BSc Computer Science</h3>
+<p>St. John's College (2022 - 2025)</p>
+</div><div class="card">
+<h3>MCA (Pursuing)</h3>
+<p>Francis Xavier Engineering College</p>
+<p>CGPA: 7.6</p>
+</div>
+</section><section class="section contact" id="contact">
+<h2>Contact</h2>
+<p>Email: shakxz18@gmail.com</p>
+<p>Phone: 6382912440</p>
+<p>LinkedIn: Shakthi Mugesh</p>
+<p>GitHub: Shakthi Mugesh 18</p>
+</section><footer>
+<p>© 2026 Shakthi Mugesh</p>
+</footer></body>
+</html>
